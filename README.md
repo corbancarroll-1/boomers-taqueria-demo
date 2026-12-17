@@ -11,9 +11,9 @@ A taqueria inside a convenience store with no website: drivers on Hwy 29 don't k
 |---|---|
 | Name, address, phone, 4.3★/65 | Google Maps |
 | Hours weekdays 5:30 AM–4 PM, closed Sunday | Business directory listing; **Saturday unknown** |
-| Every menu item | **Sample** until the owner shares the real board |
+| Menu + prices | Real, from counter menu boards (Google photos, Jul 2026) |
 | Crew / dozen orders | **Proposal** |
-| Photos | **None yet**: illustrated; Chrome went offline before photos were pulled |
+| Photos | Menu board, breakfast taco, fajita plate (Google listing) + Street View storefront |
 
 Look: Bebas Neue + Barlow, asphalt / safety orange / sunrise yellow.
 
